@@ -43,9 +43,10 @@ Our experimental setup follows the configuration of the [DeepScaleR](https://git
 
 Install the environment:
 ```bash
+# Recommend Python 3.10.
 git clone https://github.com/ScienceOne-AI/AutoThink.git
 cd deepscaler
-cd verl
+pip install -e ./verl
 pip install -e .
 ```
 
