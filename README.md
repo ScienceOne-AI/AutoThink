@@ -6,7 +6,7 @@
           🔗 <a href="https://github.com/ScienceOne-AI/AutoThink">Codebase</a>&nbsp&nbsp | 🤗 <a href="https://huggingface.co/collections/SONGJUNTU/autothink-682624e1466651b08055b479">Hugging Face</a>&nbsp&nbsp | &nbsp&nbsp📑 <a href="https://arxiv.org/abs/2505.10832">Paper</a>&nbsp&nbsp | &nbsp&nbsp📖 <a href="https://mp.weixin.qq.com/s/qcGrNjIqU1cLSg_31wijJg"> WeChat Chinese Version</a>&nbsp&nbsp
 </p>
 
-
+> 🏆 *This work has been accepted to NeurIPS 2025 (Poster).*
 
 **AutoThink** is a reinforcement learning framework designed to equip R1-style language models with **adaptive reasoning** capabilities. Instead of always thinking or never thinking, the model learns **when** to engage in explicit reasoning, balancing performance and efficiency.
 
@@ -36,23 +36,16 @@ This repository implements **AutoThink**, as described in our paper:
 
 ---
 
-## 📦 Installation
+## ⚙️ Environment Setup (Recommended)
 
-Please clone the official [DeepScaleR](https://github.com/agentica-project/rllm) repository and follow its setup instructions:
-
-Then, **replace the following three folders** in the original repo with ours:
-
-```bash
-cp -r code-release/verl     deepscaler/
-cp -r code-release/scripts  deepscaler/
-cp -r code-release/deepscaler deepscaler/
-```
+We recommend using **Python 3.10** and **PyTorch ≥ 2.1**.  
+Our experimental setup follows the configuration of the [DeepScaleR](https://github.com/agentica-project/rllm/tree/deepscaler) environment.
 
 Install the environment:
 ```bash
-# Recommend Python 3.10.
+git clone https://github.com/ScienceOne-AI/AutoThink.git
 cd deepscaler
-pip install -e ./verl
+cd verl
 pip install -e .
 ```
 
@@ -124,7 +117,7 @@ bash scripts/eval/eval_model_1.5b.sh
 ```
 
 
----
+<!-- ---
 
 
 ## 📊 Results
@@ -134,7 +127,7 @@ AutoThink achievesefficiency–accuracy trade-offs, and exhibits two inference m
 ![results](./assets/3.png)
 ![results](./assets/5.png)
 ![modes](./assets/4.png)
----
+--- -->
 
 ## 📄 Citation
 
